@@ -28,6 +28,6 @@ Asennusta tai verkkoyhteyttä ei tarvita.
 
 Opiskelumerkinnät ja asetukset tallentuvat selaimen paikalliseen muistiin. Sovellus ei lähetä niitä palvelimelle.
 
-## Kuvakaappaukset
+## Palaute
 
-Lisää sovelluksen esittelykuvat [screenshots-kansioon](screenshots/).
+Ohjelma on betavaiheessa, ja se on jatkuvan kehityksen alaisena. Kehitysideat voi lähettää KSPKtechStudios:in viralliseen sähköpostiosoitteeseen.
